@@ -1,0 +1,51 @@
+/* Generated token ramps. Dark Roast = original palette; Midnight = cooled copy of the same ramp. */
+:root {
+  --tone-0: 10 9 8;
+  --tone-1: 18 15 13;
+  --tone-2: 26 14 6;
+  --tone-3: 27 19 13;
+  --tone-4: 36 19 8;
+  --tone-5: 36 23 15;
+  --tone-6: 42 28 19;
+  --tone-7: 36 30 25;
+  --tone-8: 42 35 29;
+  --tone-9: 58 38 24;
+  --tone-10: 68 43 25;
+  --tone-11: 88 53 30;
+  --cream-0: 236 224 205;
+  --cream-1: 238 230 218;
+  --cream-2: 246 239 228;
+  --sand-0: 207 197 183;
+  --sand-1: 215 206 193;
+  --accent-rgb: 217 139 67;
+  --accent-hi-rgb: 242 166 90;
+}
+html[data-theme='midnight'] {
+  --tone-0: 6 8 20;
+  --tone-1: 10 14 28;
+  --tone-2: 10 17 37;
+  --tone-3: 13 19 38;
+  --tone-4: 14 23 48;
+  --tone-5: 16 25 47;
+  --tone-6: 19 29 54;
+  --tone-7: 19 28 47;
+  --tone-8: 22 33 54;
+  --tone-9: 26 40 71;
+  --tone-10: 29 46 83;
+  --tone-11: 36 59 105;
+  --cream-0: 209 221 247;
+  --cream-1: 215 226 253;
+  --cream-2: 223 235 255;
+  --sand-0: 184 194 218;
+  --sand-1: 192 203 227;
+}
+
+/* Hand-tuned tokens */
+:root { --accent-text: #f2a65a; --ink-list: #d7cec1; --faint: #8a8075; --ink-soft: #b9b0a5; --ink-span: #c5b9aa; --glow-rgb: 108 65 32; --frame-edge-rgb: 242 166 90; --frame-mid-rgb: 122 70 30; --grain-opacity: .05; }
+html[data-theme='light'] { --accent-text: #8a4a1a; --ink-list: #4f4338; --faint: #6c5f52; --ink-soft: #6f6155; --ink-span: #8d7c6e; --frame-edge-rgb: 217 139 67; --grain-opacity: .035; }
+html[data-theme='midnight'] {
+  color-scheme: dark;
+  --accent-text: #f2a65a; --ink-list: #cfd8f0; --muted: #a9b5d2; --faint: #98a5c8; --ink-soft: #b7c3e0; --ink-span: #c6d1ee; --accent-soft: #2c3768;
+  --glow-rgb: 36 64 150; --frame-edge-rgb: 82 124 255; --frame-mid-rgb: 34 58 140; --grain-opacity: .045;
+  --shadow: 0 26px 80px rgba(0, 0, 8, .5);
+}
